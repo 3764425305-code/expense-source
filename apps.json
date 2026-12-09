@@ -20,7 +20,7 @@
           "version": "8.0",
           "buildVersion": "71",
           "date": "2026-12-09",
-          "localizedDescription": "download via HK server",
+          "localizedDescription": "download via HK 443",
           "downloadURL": "https://app.kiko.loc.cc/Expense-unsigned.ipa",
           "size": 1312276,
           "minOSVersion": "18.0"
