@@ -11,7 +11,7 @@
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
       "version": "8.0",
       "versionDate": "2026-12-09",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/3764425305-code/expense-source@main/Expense-unsigned.ipa",
+      "downloadURL": "https://app.kiko.loc.cc:8443/Expense-unsigned.ipa",
       "size": 1312276,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
@@ -21,7 +21,7 @@
           "buildVersion": "71",
           "date": "2026-12-09",
           "localizedDescription": "8.0 toggle names",
-          "downloadURL": "https://cdn.jsdelivr.net/gh/3764425305-code/expense-source@main/Expense-unsigned.ipa",
+          "downloadURL": "https://app.kiko.loc.cc:8443/Expense-unsigned.ipa",
           "size": 1312276,
           "minOSVersion": "18.0"
         }
