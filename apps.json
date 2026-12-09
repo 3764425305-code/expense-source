@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "4.1",
+      "version": "4.2",
       "versionDate": "2026-12-09",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 671615,
+      "size": 673041,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "4.1",
-          "buildVersion": "32",
+          "version": "4.2",
+          "buildVersion": "33",
           "date": "2026-12-09",
-          "localizedDescription": "4.1 label AI vs local recognition",
+          "localizedDescription": "4.2 actually call AI when configured, surface AI errors",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 671615,
+          "size": 673041,
           "minOSVersion": "18.0"
         }
       ]
