@@ -12,16 +12,17 @@
       "version": "3.7",
       "versionDate": "2026-12-09",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 673966,
+      "size": 673969,
       "tintColor": "9333EA",
+      "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
           "version": "3.7",
           "buildVersion": "28",
           "date": "2026-12-09",
-          "localizedDescription": "3.7 fix crash in repeated sequence dedupe",
+          "localizedDescription": "Add iconURL to SideStore source",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 673966,
+          "size": 673969,
           "minOSVersion": "18.0"
         }
       ]
