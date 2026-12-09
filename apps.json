@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "3.9",
+      "version": "4.0",
       "versionDate": "2026-12-09",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 670568,
+      "size": 670506,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "3.9",
-          "buildVersion": "30",
+          "version": "4.0",
+          "buildVersion": "31",
           "date": "2026-12-09",
-          "localizedDescription": "3.9 keep AI cents amount over local integer",
+          "localizedDescription": "4.0 transfer amount includes fee",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 670568,
+          "size": 670506,
           "minOSVersion": "18.0"
         }
       ]
