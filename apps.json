@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "5.9",
+      "version": "6.0",
       "versionDate": "2026-12-09",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 725093,
+      "size": 725605,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "5.9",
-          "buildVersion": "50",
+          "version": "6.0",
+          "buildVersion": "51",
           "date": "2026-12-09",
-          "localizedDescription": "5.9 tencent games logo",
+          "localizedDescription": "6.0 text brand logos",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 725093,
+          "size": 725605,
           "minOSVersion": "18.0"
         }
       ]
