@@ -1,0 +1,31 @@
+{
+  "name": "记账更新源",
+  "identifier": "com.kiko.expense.source",
+  "sourceURL": "https://3764425305-code.github.io/expense-source/apps.json",
+  "apps": [
+    {
+      "name": "记账",
+      "bundleIdentifier": "com.kiko.expense",
+      "developerName": "kiko",
+      "subtitle": "拍照/截图识别记账",
+      "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
+      "version": "3.6",
+      "versionDate": "2026-12-09",
+      "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
+      "size": 673984,
+      "tintColor": "9333EA",
+      "versions": [
+        {
+          "version": "3.6",
+          "buildVersion": "27",
+          "date": "2026-12-09",
+          "localizedDescription": "SideStore source auto-publish on build",
+          "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
+          "size": 673984,
+          "minOSVersion": "18.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
