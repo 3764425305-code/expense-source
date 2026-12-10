@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "24.6",
+      "version": "24.7",
       "versionDate": "2026-12-11",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 4343759,
+      "size": 4359139,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "24.6",
-          "buildVersion": "237",
+          "version": "24.7",
+          "buildVersion": "238",
           "date": "2026-12-11",
-          "localizedDescription": "语音引擎可切换：识别设置选 Deepgram/智谱/系统语音",
+          "localizedDescription": "选哪个模型/语音走哪个，走不通报错不偷换；没填密钥不给选；联网问答放宽；模型名缩短靠右",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 4343759,
+          "size": 4359139,
           "minOSVersion": "18.0"
         }
       ]
