@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "23.4",
+      "version": "23.5",
       "versionDate": "2026-12-10",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 4367800,
+      "size": 4313757,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "23.4",
-          "buildVersion": "225",
+          "version": "23.5",
+          "buildVersion": "226",
           "date": "2026-12-10",
-          "localizedDescription": "23.4 You.com加千问4 Max图文模型默认，语音Deepgram，修复黑屏，AI密钥存服务器中转",
+          "localizedDescription": "23.5去掉手表App修复SideStore更新失败",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 4367800,
+          "size": 4313757,
           "minOSVersion": "18.0"
         }
       ]
