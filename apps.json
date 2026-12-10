@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "18.0",
+      "version": "18.6",
       "versionDate": "2026-12-10",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 3852038,
+      "size": 3872305,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "18.0",
-          "buildVersion": "171",
+          "version": "18.6",
+          "buildVersion": "177",
           "date": "2026-12-10",
-          "localizedDescription": "18.0 加回邮箱验证码登录保留邮箱密码和Google+启动动画手写kiko+先不注册",
+          "localizedDescription": "18.6 登录页黑色按钮颜色优化+真实邮箱验证+键盘可收起+先不注册登录注册页才弹出",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 3852038,
+          "size": 3872305,
           "minOSVersion": "18.0"
         }
       ]
