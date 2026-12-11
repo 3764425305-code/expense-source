@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "25.31",
-      "versionDate": "2026-12-11",
+      "version": "25.40",
+      "versionDate": "2026-12-12",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 4405374,
+      "size": 4408866,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "25.31",
-          "buildVersion": "272",
-          "date": "2026-12-11",
-          "localizedDescription": "菜单和重命名改回胶囊气泡；闲鱼代付收入优先闲鱼",
+          "version": "25.40",
+          "buildVersion": "281",
+          "date": "2026-12-12",
+          "localizedDescription": "系统/AI识别连通；长按菜单锚卡片、去掉三个点；列表显示收入支出、支出红色；结余卡片加大；闲鱼头像；游戏商家转账叠加一笔",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 4405374,
+          "size": 4408866,
           "minOSVersion": "18.0"
         }
       ]
