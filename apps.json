@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "25.8",
+      "version": "25.12",
       "versionDate": "2026-12-11",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 4421929,
+      "size": 4415631,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "25.8",
-          "buildVersion": "249",
+          "version": "25.12",
+          "buildVersion": "253",
           "date": "2026-12-11",
-          "localizedDescription": "修滑不动/长按不了；Telegram式长按菜单+删除粒子特效；改名字逐笔改；千问模型更新",
+          "localizedDescription": "智谱语音花了纠错；长按菜单恢复底部弹层只保留删除粒子特效；改名字叫重命名；去掉键盘完成按钮",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 4421929,
+          "size": 4415631,
           "minOSVersion": "18.0"
         }
       ]
