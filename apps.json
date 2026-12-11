@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "25.24",
+      "version": "25.28",
       "versionDate": "2026-12-11",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 4403891,
+      "size": 4407100,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "25.24",
-          "buildVersion": "265",
+          "version": "25.28",
+          "buildVersion": "269",
           "date": "2026-12-11",
-          "localizedDescription": "菜单改回原来胶囊样子，重命名改回一个输入框，去掉长按只留省略号",
+          "localizedDescription": "长按和三个点系统菜单，点屏幕收键盘，卡片去空白，重命名一个输入框",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 4403891,
+          "size": 4407100,
           "minOSVersion": "18.0"
         }
       ]
