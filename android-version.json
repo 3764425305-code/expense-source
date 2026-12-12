@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apkUrl": "https://kiko417.cv/KIKO-android.apk",
-  "notes": "付费模型一键开关：管理员开了所有人能用付费模型，关了只有免费4.6。"
+  "notes": "自动同步：登录后记账自动传服务器，卸载重装登录拉回来。\n记账成功有提示和震动。\n修免费AI识别不出。"
 }
