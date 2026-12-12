@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkUrl": "https://3764425305-code.github.io/expense-source/KIKO-android.apk",
-  "notes": "应用内更新：以后在 App 里就能更新，不用去官网。\n修拍照闪退。\n优化启动、列表滑动、图片压缩和 AI 页流畅度。"
+  "notes": "模型能看到、其他带锁提示暂未开放。\n侧滑返回上一级，主页面二次侧滑才退出。\n首页去掉红边框，图标换新。\n所有删除都要二次确认。"
 }
