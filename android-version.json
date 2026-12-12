@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://kiko417.cv/KIKO-android.apk",
-  "notes": "相册识别直接打开相册。\n同步成功/没有新账单都有提示。\n只手动同步，点同步先问同不同意上传。"
+  "notes": "记账成功弹顶部通知。\n相册识别直接打开相册。\n同步成功/没有新账单都有提示。"
 }
