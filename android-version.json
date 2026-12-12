@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://3764425305-code.github.io/expense-source/KIKO-android.apk",
-  "notes": "模型能看到、其他带锁提示暂未开放。\n侧滑返回上一级，主页面二次侧滑才退出。\n首页去掉红边框，图标换新。\n所有删除都要二次确认。"
+  "notes": "付费模型一键开关：管理员开了所有人能用付费模型，关了只有免费4.6。"
 }
