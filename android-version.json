@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://kiko417.cv/KIKO-android.apk",
-  "notes": "自动同步：登录后记账自动传服务器，卸载重装登录拉回来。\n记账成功有提示和震动。\n修免费AI识别不出。"
+  "notes": "只手动同步：点同步先问同不同意上传服务器，同意才传。\n记账成功有提示和震动。\n修免费AI识别不出。"
 }
