@@ -9,20 +9,20 @@
       "developerName": "kiko",
       "subtitle": "拍照/截图识别记账",
       "localizedDescription": "拍照、截图、快捷指令识别账单，自动备份，订阅管理。",
-      "version": "25.94",
+      "version": "25.96",
       "versionDate": "2026-12-14",
       "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-      "size": 4551240,
+      "size": 4572039,
       "tintColor": "9333EA",
       "iconURL": "https://3764425305-code.github.io/expense-source/icon.png",
       "versions": [
         {
-          "version": "25.94",
-          "buildVersion": "335",
+          "version": "25.96",
+          "buildVersion": "337",
           "date": "2026-12-14",
-          "localizedDescription": "记账 25.94（构建 335）",
+          "localizedDescription": "记账 25.96（构建 337）",
           "downloadURL": "https://3764425305-code.github.io/expense-source/Expense-unsigned.ipa",
-          "size": 4551240,
+          "size": 4572039,
           "minOSVersion": "18.0"
         }
       ]
