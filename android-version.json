@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://3764425305-code.github.io/expense-source/KIKO-android.apk",
-  "notes": "修复智谱 5.3 图片识别 400。"
+  "notes": "名字清理和同游戏合并跟苹果一致。"
 }
