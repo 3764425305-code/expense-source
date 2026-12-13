@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apkUrl": "https://3764425305-code.github.io/expense-source/KIKO-android.apk",
-  "notes": "名字清理和同游戏合并跟苹果一致。"
+  "notes": "Jarvis 接入（仅管理员），识别设置第一个就是 Jarvis。"
 }
